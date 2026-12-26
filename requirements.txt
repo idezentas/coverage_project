@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+# İsteğe bağlı (yalnızca planners/rl_train_sb3.py için):
+# gymnasium
+# stable-baselines3
+# torch

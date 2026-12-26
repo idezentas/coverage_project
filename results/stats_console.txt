@@ -1,0 +1,34 @@
+ level      metric   H         p
+  easy    coverage 734 2.99e-154
+  easy       steps 474  3.25e-98
+  easy path_length 476  1.39e-98
+  easy repeat_rate 197  6.06e-39
+  easy       turns 357  3.53e-73
+medium    coverage 733 5.25e-154
+medium       steps 521 2.33e-108
+medium path_length 522 1.31e-108
+medium repeat_rate 205  1.16e-40
+medium       turns 352  3.75e-72
+  hard    coverage 704 7.87e-148
+  hard       steps 662 9.06e-139
+  hard path_length 662 8.56e-139
+  hard repeat_rate 305  4.54e-62
+  hard       turns 593 7.02e-124
+
+Hibrit vs Greedy+A* (eşli Wilcoxon, Holm):
+ level      metric  mean_A  mean_B   p_holm  effect_r
+  easy    coverage     100     100        1         0
+  easy       steps     229     272 1.08e-16        -1
+  easy path_length     229     272 1.08e-16        -1
+  easy repeat_rate    10.1    24.1 1.09e-16        -1
+  easy       turns     110     121 3.72e-08    -0.691
+medium    coverage     100     100        1         0
+medium       steps     218     258 1.08e-16    -0.999
+medium path_length     218     258 1.08e-16    -0.999
+medium repeat_rate    13.5    26.9 1.09e-16    -0.999
+medium       turns     105     120 2.62e-13    -0.896
+  hard    coverage     100     100        1         0
+  hard       steps     229     264 1.09e-16    -0.993
+  hard path_length     229     264 1.09e-16    -0.993
+  hard repeat_rate    27.3    36.7 1.78e-16    -0.992
+  hard       turns     123     134 4.22e-12    -0.844
